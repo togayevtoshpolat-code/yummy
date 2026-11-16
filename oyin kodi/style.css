@@ -1,0 +1,18 @@
+:root{--bg:#14110c;--card:#231c10;--tx:#fff6e0;--ac:#ff9a1f;--ac2:#ffd23d;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);color:var(--tx);font:14px system-ui,sans-serif;overflow:hidden;touch-action:none}
+canvas{display:block;width:100%;height:100%;cursor:none}
+.hud{position:fixed;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 0;display:flex;justify-content:space-between;pointer-events:none;gap:8px}
+.bar{width:150px;height:12px;background:#0006;border-radius:6px;overflow:hidden;border:1px solid #fff3}.bar i{display:block;height:100%;background:linear-gradient(90deg,#3dff8a,#ffe14d);transition:width .1s}
+.sc{font-size:26px;font-weight:800;text-align:center}.sc small{display:block;font-size:11px;font-weight:500;opacity:.7}
+#menu,#end{position:fixed;inset:0;background:#0b0e17ee;display:flex;align-items:center;justify-content:center;z-index:5}
+.box{background:var(--card);padding:24px;border-radius:16px;width:min(360px,92vw);text-align:center;border:1px solid #fff2}
+h1{margin:0 0 4px;font-size:34px;letter-spacing:3px;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;color:transparent}
+input{width:100%;padding:11px;margin:6px 0;border-radius:10px;border:1px solid #fff3;background:#0b0e17;color:var(--tx);font-size:15px}
+button{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;font-size:15px;cursor:pointer;width:100%;margin-top:8px}
+#chat{position:fixed;left:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);width:min(280px,60vw);z-index:3}
+#log{max-height:110px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;text-shadow:0 1px 2px #000;margin-bottom:4px}
+#log div{background:#0007;padding:2px 8px;border-radius:6px;margin-top:2px;width:fit-content;max-width:100%}
+#em{display:flex;gap:4px;margin-bottom:4px}#em button{width:auto;padding:4px 9px;margin:0;background:#fff2;font-size:16px}
+#ci{margin:0;padding:8px;font-size:13px}
+#st{position:fixed;top:48px;left:0;right:0;text-align:center;font-size:12px;opacity:.8;pointer-events:none}
+#big{position:fixed;top:38%;left:0;right:0;text-align:center;font-size:42px;font-weight:900;pointer-events:none;text-shadow:0 2px 12px #000}
