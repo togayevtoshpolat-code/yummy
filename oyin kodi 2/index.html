@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DUEL 1v1 BATTLE</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div class="hud">
+ <div class="pl"><div id="nm">Siz</div><div class="bar"><i id="hp" style="width:100%"></i></div><div class="bar ar"><i id="ar" style="width:0%"></i></div><small id="lv"></small></div>
+ <div class="sc"><span id="s1">0</span> : <span id="s2">0</span><small id="zt">5 ta kill g‘alaba</small></div>
+ <div class="pl r"><div id="on">Raqib</div><div class="bar"><i id="hp2" style="width:100%"></i></div><small id="dc"></small></div>
+</div>
+<div id="st"></div><div id="big"></div><div id="kf"></div>
+<div id="tb"><button id="bd">⚡</button><button id="br">↻</button><button id="bq">🔫</button></div>
+<div id="chat"><div id="log"></div><div id="em"></div><input id="ci" placeholder="Raqib bilan suhbat… (Enter)" maxlength="80"></div>
+<div id="menu"><div class="box"><h1>DUEL 1v1</h1>
+<p style="opacity:.75;margin:0 0 6px;font-size:12px">WASD — yurish · sichqoncha — nishon/o‘q · Space — dash · R — zaryad · Q — qurol almashtirish<br>Z X C V B N — emotsiyalar · M — ovoz<br>Yerdagi yaltiroq qurol, dori va zirhlarni yurib oling!<br>Telefonda: chap — yurish, o‘ng — nishon va o‘q</p>
+<div style="font-weight:700;margin-top:6px">Kiyimingizni tanlang</div><div id="outs"></div>
+<input id="nick" placeholder="Taxallusingiz" maxlength="12"><input id="code" placeholder="Xona kodi (do‘stingiz bilan bir xil)" maxlength="10">
+<button id="go">O‘YNASH</button><p style="opacity:.6;font-size:12px">Raqib topilmasa, bot bilan o‘ynaysiz. Do‘stingiz shu kodni kiritsa, jonli duel boshlanadi.</p></div></div>
+<div id="end" style="display:none"><div class="box"><h1 id="et"></h1><p id="ep"></p><button id="re">YANA BIR O‘YIN</button></div></div>
+<script src="game.js"></script></body></html>
